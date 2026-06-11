@@ -1,0 +1,19 @@
+PDF Upload
+      ↓
+PDF Parser
+      ↓
+Text Cleaning
+      ↓
+Chunking
+      ↓
+Embedding Model
+      ↓
+Vector Database
+      ↓
+Knowledge Graph Builder
+      ↓
+LLM Note Generator
+      ↓
+Structured Notes
+      ↓
+Export to PDF/Markdown
